@@ -1,0 +1,17 @@
+.error {
+  color: red;
+}
+.prompt-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+.prompt-item input[type="radio"] {
+  transform: scale(1.5);
+  cursor: pointer;
+}
